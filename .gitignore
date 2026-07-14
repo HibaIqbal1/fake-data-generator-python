@@ -1,0 +1,7 @@
+Fake_Customers.xlsx
+
+__pycache__/
+
+*.pyc
+
+.vscode/
